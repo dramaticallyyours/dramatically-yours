@@ -149,6 +149,11 @@
       .freebie .btn:hover { box-shadow: 4px 4px 0 rgba(20,16,12,0.45); }
       @media (max-width: 700px) { .freebie .btn { margin-left: 0; } }
 
+      /* ---------- Seasonal spotlight ---------- */
+      .spotlight { background: var(--bg-alt); border-bottom: 3px solid var(--line); }
+      .spotlight-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+      @media (max-width: 700px) { .spotlight-grid { grid-template-columns: 1fr; } }
+
       /* ---------- Sections ---------- */
       section.block { padding: 56px 0; }
       .section-head { display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap; margin-bottom: 8px; }
@@ -315,6 +320,31 @@
           <a class="btn" href="https://www.teacherspayteachers.com/store/dramatically-yours" target="_blank" rel="noopener">Get it free</a>
         </div>
       </div>
+
+      <!-- UIL SPOTLIGHT -->
+      <section class="block spotlight" id="uil">
+        <div class="wrap">
+          <div class="section-head">
+            <h2>UIL One-Act Season</h2>
+            <p>District contest coming up? Start with a program built for contest day — district cover, cast list, and critic judges bios, ready to customize and print.</p>
+          </div>
+          <hr class="rule" />
+          <div class="spotlight-grid">
+            <article class="card">
+              <div class="tags"><span class="tag shop-tpt">TPT</span><span class="tag fmt">Google Docs</span></div>
+              <h3>UIL One-Act Play Contest Program</h3>
+              <p>Two sheets, eight pages: an editable district contest cover with participating schools and contest date, a cast list, and bio space for the critic judges.</p>
+              <div class="foot"><span class="price">$5</span><a href="https://www.teacherspayteachers.com/Product/UIL-One-Act-Play-Contest-Program-2-Sheets-8-Pages-Google-Docs-Template-9257369" target="_blank" rel="noopener">View on TPT</a></div>
+            </article>
+            <article class="card">
+              <div class="tags"><span class="tag shop-tpt">TPT</span><span class="tag fmt">Canva Template</span></div>
+              <h3>UIL One-Act Play Contest Program — Canva Template (6 Schools)</h3>
+              <p>The Canva edition, set up for six participating schools. Customize the contest details, cast, and judges, then print for contest day.</p>
+              <div class="foot"><span class="price">$5</span><a href="https://www.teacherspayteachers.com/store/dramatically-yours" target="_blank" rel="noopener">View on TPT</a></div>
+            </article>
+          </div>
+        </div>
+      </section>
 
       <!-- CATALOG -->
       <section class="block" id="catalog">
